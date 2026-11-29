@@ -106,7 +106,7 @@ export default function Layout() {
           ]}
           copyright="© 2026 Green Ridge Landscaping. All rights reserved."
           backToTop="Back to top"
-          imageSrc="https://img.b2bpic.net/free-photo/beautiful-modern-house-cement-view-from-garden_1127-3209.jpg"
+          imageSrc="https://img.b2bpic.net/free-photo/beautiful-modern-house-cement-view-from-garden_1127-3209.jpg?_wi=2"
           imageAlt="Austin home exterior featuring freshly installed native landscaping"
           ariaLabel="Footer navigation"
         />
