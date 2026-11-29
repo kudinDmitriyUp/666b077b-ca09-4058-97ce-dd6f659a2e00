@@ -144,7 +144,7 @@ export default function HomePage() {
               quote: "The team converted our patchy lawn into a drought-hardy native garden that looks great all summer.",
               name: "Chloe Carter",
               role: "Homeowner in South Austin",
-              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-modern-house-cement-view-from-garden_1127-3209.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-modern-house-cement-view-from-garden_1127-3209.jpg?_wi=1",
               imageAlt: "modern house exterior with garden"
             },
             {
